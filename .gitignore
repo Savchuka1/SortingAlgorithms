@@ -1,2 +1,19 @@
+# Python
 __pycache__/
 *.py[cod]
+*.so
+.Python
+venv/
+env/
+
+# Данные и результаты (генерируются заново)
+data/*.csv
+results/*.png
+results/*.jpg
+results/*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
